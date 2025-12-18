@@ -1,0 +1,13 @@
+{
+  "name": "poc-keyway",
+  "version": "1.0.0",
+  "description": "Hello World TypeScript project",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  }
+}
