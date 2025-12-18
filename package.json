@@ -9,5 +9,8 @@
   },
   "devDependencies": {
     "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "tsc": "^2.0.4"
   }
 }
